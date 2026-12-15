@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>【12月】micro:bitで発見！身近な科学のふしぎ</title>
+  <meta name="description" content="身近な科学のふしぎをたいけんできるmicro:bitのプログラム集です。" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body
+  class="mode-easy"
+  data-title-easy="【12月】micro:bitで発見！身近な科学のふしぎ"
+  data-title-normal="【12月】micro:bitで発見！身近な科学のふしぎ"
+  data-lead-easy="身近な科学のふしぎをたいけんできるmicro:bitのプログラム集です。"
+  data-lead-normal="身近な科学のふしぎを体験できるmicro:bitのプログラム集です。"
+>
+  <div id="header"></div>
+  <div id="nav"></div>
+  <main id="main" class="wrap">
+<section id="section-1" aria-labelledby="section-1-h">
+
+  <h2 id="section-1-h">
+    <span aria-hidden="true">🏠</span>
+    <span class="text-easy" id="sample1-title">
+      ナカとソトの温度くらべ
+    </span>
+    <span class="text-normal">
+      ナカとソトの温度くらべ
+    </span>
+    <span class="meta">
+      — 理科（小学4年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、2台のmicro:bitの「温度センサー」を使って、たてものの中と外の温度をくらべることができます。どちらが何度高いか、ひくいかを数字とやじるしで知ることができます。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、2台のmicro:bitの「温度センサー」を使って、建物の中と外の温度をくらべることができます。どちらが何度高いか、低いかを数字と矢印で知ることができます。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-1-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">2台のmicro:bitに同じプログラムを書きこむ</span>
+          <span class="text-normal">2台のmicro:bitに同じプログラムを書き込む</span>
+        </li>
+        <li>
+          <span class="text-easy">画面に「A ナカ」「B ソト」がくり返しひょうじされる</span>
+          <span class="text-normal">画面に「A ナカ」「B ソト」がくり返し表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">たてものの中におくmicro:bitはAボタンをおす</span>
+          <span class="text-normal">建物の中に置くmicro:bitはAボタンを押す</span>
+        </li>
+        <li>
+          <span class="text-easy">たてものの外におくmicro:bitはBボタンをおす</span>
+          <span class="text-normal">建物の外に置くmicro:bitはBボタンを押す</span>
+        </li>
+        <li>
+          <span class="text-easy">「ソクテイ」とひょうじされたあと、光の点が1つずつふえる動きが始まる</span>
+          <span class="text-normal">「ソクテイ」と表示されたあと、光の点が1つずつ増える動きが始まる</span>
+        </li>
+        <li>
+          <span class="text-easy">2台のmicro:bitは2秒ごとに温度をはかり、おたがいに温度のデータを送る</span>
+          <span class="text-normal">2台のmicro:bitは2秒ごとに温度をはかり、おたがいに温度のデータを送る</span>
+        </li>
+        <li>
+          <span class="text-easy">中のmicro:bitは、Aボタンで中の温度、Bボタンで外との温度のさをひょうじする</span>
+          <span class="text-normal">中のmicro:bitは、Aボタンで中の温度、Bボタンで外との温度の差を表示する</span>
+        </li>
+        <li>
+          <span class="text-easy">外のmicro:bitは、Aボタンで中との温度のさ、Bボタンで外の温度をひょうじする</span>
+          <span class="text-normal">外のmicro:bitは、Aボタンで中との温度の差、Bボタンで外の温度を表示する</span>
+        </li>
+        <li>
+          <span class="text-easy">「ソト5ド↓」は、外の方が5度ひくいことを表す</span>
+          <span class="text-normal">「ソト5ド↓」は、外の方が5度低いことを表す</span>
+        </li>
+        <li>
+          <span class="text-easy">「ナカ5ド↑」は、中の方が5度高いことを表す</span>
+          <span class="text-normal">「ナカ5ド↑」は、中の方が5度高いことを表す</span>
+        </li>
+        <li>
+          <span class="text-easy">中と外の温度が同じときは「オナジ」とひょうじされる</span>
+          <span class="text-normal">中と外の温度が同じときは「オナジ」と表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">ひょうじが終わると、また光の点が1つずつふえる動きにもどる</span>
+          <span class="text-normal">表示が終わると、また光の点が1つずつ増える動きに戻る</span>
+        </li>
+        <li>
+          <span class="text-easy">A+Bボタンを同時におすか、micro:bitをふると、さいしょの画面にもどる</span>
+          <span class="text-normal">A+Bボタンを同時に押すか、micro:bitをふると、最初の画面に戻る</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-1-gif"
+        src="img/202612_01.png"
+        alt="ナカとソトの温度くらべをmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-1-gif',
+          'img/202612_01.gif',
+          'img/202612_01.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">温度センサーを使って温度をはかるたいけん</span>
+          <span class="text-normal">温度センサーを使って温度をはかる体験</span>
+        </li>
+        <li>
+          <span class="text-easy">はなれた場所の温度を知るたいけん</span>
+          <span class="text-normal">はなれた場所の温度を知る体験</span>
+        </li>
+        <li>
+          <span class="text-easy">数字とやじるしから温度のちがいを読み取る学習</span>
+          <span class="text-normal">数字と矢印から温度のちがいを読み取る学習</span>
+        </li>
+        <li>
+          <span class="text-easy">場所によって温度がちがうことへの気づき</span>
+          <span class="text-normal">場所によって温度がちがうことへの気づき</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">日なたと日かげの温度をくらべる</span>
+          <span class="text-normal">日なたと日かげの温度をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">朝、昼、夕方の温度をくらべる</span>
+          <span class="text-normal">朝、昼、夕方の温度をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">教室とろうかの温度をくらべる</span>
+          <span class="text-normal">教室とろうかの温度をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">温度をはかっているときの光の動きをかえる</span>
+          <span class="text-normal">温度をはかっているときの光の動きを変える</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-ナカとソトの温度くらべ.hex"
+      download
+      aria-labelledby="
+        sample1-title
+        sample1-btn
+      "
+    >
+      <span id="sample1-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+<section id="section-2" aria-labelledby="section-2-h">
+
+  <h2 id="section-2-h">
+    <span aria-hidden="true">⚖️</span>
+    <span class="text-easy" id="sample2-title">
+      てこのつり合いチャレンジ
+    </span>
+    <span class="text-normal">
+      てこのつり合いチャレンジ
+    </span>
+    <span class="meta">
+      — 理科（小学6年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、micro:bitを使って、てこの左右の数字をくらべながら、つり合うじょうたいを見つけるゲームを楽しむことができます。みぎがわの数字をふやしたりへらしたりして、3問すべてのつり合いにちょうせんします。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、micro:bitを使って、てこの左右の数字をくらべながら、つり合う状態を見つけるゲームを楽しむことができます。右側の数字を増やしたり減らしたりして、3問すべてのつり合いに挑戦します。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-2-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">さいしょに「B」と右やじるしがこうごにひょうじされる</span>
+          <span class="text-normal">最初に「B」と右矢印が交互に表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">Bボタンをおすとゲームがスタートする</span>
+          <span class="text-normal">Bボタンを押すとゲームがスタートする</span>
+        </li>
+        <li>
+          <span class="text-easy">さいしょだけ「←ヒダリ」「→ミギ」のカタカナドット絵がスクロールひょうじされる</span>
+          <span class="text-normal">最初だけ「←ヒダリ」「→ミギ」のカタカナドット絵がスクロール表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">つづいて「A」「↑」、少し間を空けて「B」「↓」がひょうじされ、そうさほうほうをかくにんできる</span>
+          <span class="text-normal">続いて「A」「↑」、少し間を空けて「B」「↓」が表示され、操作方法を確認できる</span>
+        </li>
+        <li>
+          <span class="text-easy">第1問が始まり、左やじるしとランダムな数字、右やじるしとべつの数字がじゅんばんにひょうじされる</span>
+          <span class="text-normal">第1問が始まり、左矢印とランダムな数字、右矢印と別の数字が順番に表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">Aボタンをおすとみぎがわの数字が1ふえ、Bボタンをおすと1へる</span>
+          <span class="text-normal">Aボタンを押すと右側の数字が1増え、Bボタンを押すと1減る</span>
+        </li>
+        <li>
+          <span class="text-easy">数字をへんこうするたびに、へんこう後の数字とてこのかたむきがひょうじされる</span>
+          <span class="text-normal">数字を変更するたびに、変更後の数字とてこの傾きが表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">左右の数字のさが大きいと大きくかたむき、さが1〜2になると少しかたむいた形になる</span>
+          <span class="text-normal">左右の数字の差が大きいと大きく傾き、差が1〜2になると少し傾いた形になる</span>
+        </li>
+        <li>
+          <span class="text-easy">左右の数字が同じになると、水平なてことえがおがひょうじされて次の問題に進む</span>
+          <span class="text-normal">左右の数字が同じになると、水平なてこと笑顔が表示されて次の問題に進む</span>
+        </li>
+        <li>
+          <span class="text-easy">第2問と第3問はカタカナのせつめいをはぶき、左右のやじるしと数字から始まる</span>
+          <span class="text-normal">第2問と第3問はカタカナの説明を省き、左右の矢印と数字から始まる</span>
+        </li>
+        <li>
+          <span class="text-easy">A+Bボタンを同時におすと、げんざいの問題の左右の数字をもう一度かくにんできる</span>
+          <span class="text-normal">A+Bボタンを同時に押すと、現在の問題の左右の数字をもう一度確認できる</span>
+        </li>
+        <li>
+          <span class="text-easy">3問すべてせいかいするとえがおがひょうじされ、さいしょの開始画面にもどる</span>
+          <span class="text-normal">3問すべて正解すると笑顔が表示され、最初の開始画面に戻る</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-2-gif"
+        src="img/202612_02.png"
+        alt="てこのつり合いチャレンジをmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-2-gif',
+          'img/202612_02.gif',
+          'img/202612_02.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">てこの左右のつり合いをLEDのかたむきでたしかめる学習</span>
+          <span class="text-normal">てこの左右のつり合いをLEDの傾きで確かめる学習</span>
+        </li>
+        <li>
+          <span class="text-easy">左右の数字の大小と、てこのかたむきのかんけいを考える活動</span>
+          <span class="text-normal">左右の数字の大小と、てこの傾きの関係を考える活動</span>
+        </li>
+        <li>
+          <span class="text-easy">数字のさが小さくなるにつれて、つり合いに近づく様子をかんさつする学習</span>
+          <span class="text-normal">数字の差が小さくなるにつれて、つり合いに近づく様子を観察する学習</span>
+        </li>
+        <li>
+          <span class="text-easy">予想とけっかをくらべながら、しこうさくごして問題をとく力のいくせい</span>
+          <span class="text-normal">予想と結果をくらべながら、試行錯誤して問題を解く力の育成</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">AボタンとBボタンを使い、できるだけ少ないそうさ回数でつり合わせる</span>
+          <span class="text-normal">AボタンとBボタンを使い、できるだけ少ない操作回数でつり合わせる</span>
+        </li>
+        <li>
+          <span class="text-easy">左右の数字のさによって、てこのかたむきがどうかわるかをきろく</span>
+          <span class="text-normal">左右の数字の差によって、てこの傾きがどう変わるかを記録</span>
+        </li>
+        <li>
+          <span class="text-easy">問題数を3問から5問や10問にふやすくふう</span>
+          <span class="text-normal">問題数を3問から5問や10問に増やす工夫</span>
+        </li>
+        <li>
+          <span class="text-easy">じっさいのてこを使い、おもりの重さや支点からのきょりとつり合いのかんけいを調べる</span>
+          <span class="text-normal">実際のてこを使い、おもりの重さや支点からの距離とつり合いの関係を調べる</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-てこのつり合いチャレンジ.hex"
+      download
+      aria-labelledby="
+        sample2-title
+        sample2-btn
+      "
+    >
+      <span id="sample2-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+<section id="section-3" aria-labelledby="section-3-h">
+
+  <h2 id="section-3-h">
+    <span aria-hidden="true">💧</span>
+    <span class="text-easy" id="sample3-title">
+      水はどちらに流れる？
+    </span>
+    <span class="text-normal">
+      水はどちらに流れる？
+    </span>
+    <span class="meta">
+      — 理科（小学4年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、micro:bitのかそくどセンサーを使って、本体をかたむけるとLEDのすいてきがひくい方向へ流れる様子をかんさつすることができます。すいてきの数をふやしたりへらしたりしながら、かたむきによる動きのちがいを学びます。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、micro:bitの加速度センサーを使って、本体を傾けるとLEDの水滴が低い方向へ流れる様子を観察することができます。水滴の数を増やしたり減らしたりしながら、傾きによる動きのちがいを学びます。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-3-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">さいしょに3このすいてきがLEDにひょうじされる</span>
+          <span class="text-normal">最初に3個の水滴がLEDに表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">micro:bitを左右にかたむけると、すいてきがひくい方へいどうする</span>
+          <span class="text-normal">micro:bitを左右に傾けると、水滴が低い方へ移動する</span>
+        </li>
+        <li>
+          <span class="text-easy">上下やななめにかたむけると、その方向へすいてきがいどうする</span>
+          <span class="text-normal">上下や斜めに傾けると、その方向へ水滴が移動する</span>
+        </li>
+        <li>
+          <span class="text-easy">小さくかたむけるとゆっくり、大きくかたむけると速くいどうする</span>
+          <span class="text-normal">小さく傾けるとゆっくり、大きく傾けると速く移動する</span>
+        </li>
+        <li>
+          <span class="text-easy">すいてきが画面のはじまでいどうすると止まり、反対にかたむけるともどってくる</span>
+          <span class="text-normal">水滴が画面の端まで移動すると止まり、反対に傾けると戻ってくる</span>
+        </li>
+        <li>
+          <span class="text-easy">すいてきどうしは重ならず、ぶつかるとその場所へのいどうが止まる</span>
+          <span class="text-normal">水滴同士は重ならず、ぶつかるとその場所への移動が止まる</span>
+        </li>
+        <li>
+          <span class="text-easy">Aボタンをおすと、画面の上から新しいすいてきが1こ落ちてくる</span>
+          <span class="text-normal">Aボタンを押すと、画面の上から新しい水滴が1個落ちてくる</span>
+        </li>
+        <li>
+          <span class="text-easy">ついかされたすいてきは1マスずつ下へ落ち、ほかのすいてきにぶつかると止まる</span>
+          <span class="text-normal">追加された水滴は1マスずつ下へ落ち、ほかの水滴にぶつかると止まる</span>
+        </li>
+        <li>
+          <span class="text-easy">Aボタンですいてきをさいだい5こまでふやすことができる</span>
+          <span class="text-normal">Aボタンで水滴を最大5個まで増やすことができる</span>
+        </li>
+        <li>
+          <span class="text-easy">Bボタンをおすとすいてきが1こへり、さいてい1こまでへらせる</span>
+          <span class="text-normal">Bボタンを押すと水滴が1個減り、最低1個まで減らせる</span>
+        </li>
+        <li>
+          <span class="text-easy">A+Bボタンを同時におすとすいてきの動きが一時ていしし、もう一度おすとさいかいする</span>
+          <span class="text-normal">A+Bボタンを同時に押すと水滴の動きが一時停止し、もう一度押すと再開する</span>
+        </li>
+        <li>
+          <span class="text-easy">micro:bitをふるとすいてきがすべて消えて0こになる</span>
+          <span class="text-normal">micro:bitを振ると水滴がすべて消えて0個になる</span>
+        </li>
+        <li>
+          <span class="text-easy">すいてきが0こになっても、Aボタンをおすと上から1こ落ちてきてふたたびじっけんできる</span>
+          <span class="text-normal">水滴が0個になっても、Aボタンを押すと上から1個落ちてきて再び実験できる</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-3-gif"
+        src="img/202612_03.png"
+        alt="水はどちらに流れる？をmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-3-gif',
+          'img/202612_03.gif',
+          'img/202612_03.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">水が高い場所からひくい場所へ流れることを考える学習</span>
+          <span class="text-normal">水が高い場所から低い場所へ流れることを考える学習</span>
+        </li>
+        <li>
+          <span class="text-easy">かそくどセンサーを使って本体のかたむきとLEDの動きをむすびつけるたいけん</span>
+          <span class="text-normal">加速度センサーを使って本体の傾きとLEDの動きを結びつける体験</span>
+        </li>
+        <li>
+          <span class="text-easy">かたむきの方向や大きさによってすいてきの動きがかわることをかんさつする活動</span>
+          <span class="text-normal">傾きの方向や大きさによって水滴の動きが変わることを観察する活動</span>
+        </li>
+        <li>
+          <span class="text-easy">すいてきの数や動きをかえながら予想とけっかをくらべる学習</span>
+          <span class="text-normal">水滴の数や動きを変えながら予想と結果をくらべる学習</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">かたむける角度をかえてすいてきの流れる速さをひかく</span>
+          <span class="text-normal">傾ける角度を変えて水滴の流れる速さを比較</span>
+        </li>
+        <li>
+          <span class="text-easy">すいてきを1こから5こまでふやして動きのちがいをかんさつ</span>
+          <span class="text-normal">水滴を1個から5個まで増やして動きのちがいを観察</span>
+        </li>
+        <li>
+          <span class="text-easy">すいてきが動き始める角度をへんこうするくふう</span>
+          <span class="text-normal">水滴が動き始める角度を変更する工夫</span>
+        </li>
+        <li>
+          <span class="text-easy">じっさいに水を流してプログラムの動きとひかくするじっけん</span>
+          <span class="text-normal">実際に水を流してプログラムの動きと比較する実験</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-水はどちらに流れる？.hex"
+      download
+      aria-labelledby="
+        sample3-title
+        sample3-btn
+      "
+    >
+      <span id="sample3-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+<section id="section-4" aria-labelledby="section-4-h">
+
+  <h2 id="section-4-h">
+    <span aria-hidden="true">📡</span>
+    <span class="text-easy" id="sample4-title">
+      電波でかくれんぼ
+    </span>
+    <span class="text-normal">
+      電波でかくれんぼ
+    </span>
+    <span class="meta">
+      — 総合（小学3年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、2台のmicro:bitとむせんつうしんを使って、かくれんぼを楽しむことができます。電波の強さをヒントに、かくされたmicro:bitを見つけるゲームです。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、2台のmicro:bitと無線通信を使って、かくれんぼを楽しむことができます。電波の強さをヒントに、かくされたmicro:bitを見つけるゲームです。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-4-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">2台のmicro:bitに同じプログラムを書きこむ</span>
+          <span class="text-normal">2台のmicro:bitに同じプログラムを書き込む</span>
+        </li>
+        <li>
+          <span class="text-easy">画面に「A カクス」「B サガス」がくり返しひょうじされる</span>
+          <span class="text-normal">画面に「A カクス」「B サガス」がくり返し表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">かくす方のmicro:bitはAボタンをおす</span>
+          <span class="text-normal">かくす方のmicro:bitはAボタンを押す</span>
+        </li>
+        <li>
+          <span class="text-easy">「カクシ中・・・」とひょうじされ、電波を送りつづける</span>
+          <span class="text-normal">「カクシ中・・・」と表示され、電波を送り続ける</span>
+        </li>
+        <li>
+          <span class="text-easy">そのmicro:bitをすきな場所にかくす</span>
+          <span class="text-normal">そのmicro:bitを好きな場所にかくす</span>
+        </li>
+        <li>
+          <span class="text-easy">さがす方のmicro:bitはBボタンをおす</span>
+          <span class="text-normal">さがす方のmicro:bitはBボタンを押す</span>
+        </li>
+        <li>
+          <span class="text-easy">電波の強さに合わせて、画面に光のぼうグラフがひょうじされる</span>
+          <span class="text-normal">電波の強さに合わせて、画面に光の棒グラフが表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">光が少ないときは電波が弱く、光が多いときは電波が強いことを表す</span>
+          <span class="text-normal">光が少ないときは電波が弱く、光が多いときは電波が強いことを表す</span>
+        </li>
+        <li>
+          <span class="text-easy">光のふえ方やへり方をヒントに、かくされたmicro:bitをさがす</span>
+          <span class="text-normal">光の増え方や減り方をヒントに、かくされたmicro:bitをさがす</span>
+        </li>
+        <li>
+          <span class="text-easy">A+Bボタンを同時におすと、さいしょの画面にもどる</span>
+          <span class="text-normal">A+Bボタンを同時に押すと、最初の画面に戻る</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-4-gif"
+        src="img/202612_04.png"
+        alt="電波でかくれんぼをmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-4-gif',
+          'img/202612_04.gif',
+          'img/202612_04.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">目に見えない電波の強さを知るたいけん</span>
+          <span class="text-normal">目に見えない電波の強さを知る体験</span>
+        </li>
+        <li>
+          <span class="text-easy">はなれた場所でも電波でじょうほうを送れることへの気づき</span>
+          <span class="text-normal">はなれた場所でも電波で情報を送れることへの気づき</span>
+        </li>
+        <li>
+          <span class="text-easy">光のふえ方やへり方から、かくされた場所を考える学習</span>
+          <span class="text-normal">光の増え方や減り方から、かくされた場所を考える学習</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">友だちとかくす役とさがす役を交代する</span>
+          <span class="text-normal">友だちとかくす役とさがす役を交代する</span>
+        </li>
+        <li>
+          <span class="text-easy">何秒で見つけられるかをきそう</span>
+          <span class="text-normal">何秒で見つけられるかを競う</span>
+        </li>
+        <li>
+          <span class="text-easy">つくえの下や箱の中など、かくす場所をかえて電波の強さをくらべる</span>
+          <span class="text-normal">机の下や箱の中など、かくす場所を変えて電波の強さをくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">電波の強さを表す光の形をかえる</span>
+          <span class="text-normal">電波の強さを表す光の形を変える</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-電波でかくれんぼ.hex"
+      download
+      aria-labelledby="
+        sample4-title
+        sample4-btn
+      "
+    >
+      <span id="sample4-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+<section id="section-5" aria-labelledby="section-5-h">
+
+  <h2 id="section-5-h">
+    <span aria-hidden="true">🌡️</span>
+    <span class="text-easy" id="sample5-title">
+      10秒温度計
+    </span>
+    <span class="text-normal">
+      10秒温度計
+    </span>
+    <span class="meta">
+      — 理科（小学3年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、micro:bitの温度センサーを使って、10秒後の本体の温度を調べることができます。micro:bitを手でにぎり、手のぬくもりで温度がどのようにかわるかをたしかめます。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、micro:bitの温度センサーを使って、10秒後の本体の温度を調べることができます。micro:bitを手でにぎり、手のぬくもりで温度がどのようにかわるかを確かめます。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-5-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">さいしょに「B」と右やじるしがかわりばんこにひょうじされる</span>
+          <span class="text-normal">最初に「B」と右矢印がかわりばんこに表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">Bボタンをおすと、10秒間の温度を調べる時間が始まる</span>
+          <span class="text-normal">Bボタンを押すと、10秒間の温度を調べる時間が始まる</span>
+        </li>
+        <li>
+          <span class="text-easy">「ニギッテ」のカタカナドット絵が横にスクロールしてひょうじされる</span>
+          <span class="text-normal">「ニギッテ」のカタカナドット絵が横にスクロールして表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">micro:bitを手でにぎってあたためる</span>
+          <span class="text-normal">micro:bitを手でにぎってあたためる</span>
+        </li>
+        <li>
+          <span class="text-easy">小さなハートと大きなハートがかわりばんこにひょうじされる</span>
+          <span class="text-normal">小さなハートと大きなハートがかわりばんこに表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">Bボタンをおしてからやく10秒後に、そのときの温度をはかる</span>
+          <span class="text-normal">Bボタンをおしてから約10秒後に、そのときの温度をはかる</span>
+        </li>
+        <li>
+          <span class="text-easy">温度の数字と度を表すマークがひょうじされる</span>
+          <span class="text-normal">温度の数字と度を表すマークが表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">温度のひょうじが終わると、さいしょの画面にもどる</span>
+          <span class="text-normal">温度の表示が終わると、最初の画面に戻る</span>
+        </li>
+        <li>
+          <span class="text-easy">もう一度Bボタンをおすと、何回でも温度を調べられる</span>
+          <span class="text-normal">もう一度Bボタンを押すと、何回でも温度を調べられる</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-5-gif"
+        src="img/202612_05.png"
+        alt="10秒温度計をmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-5-gif',
+          'img/202612_05.gif',
+          'img/202612_05.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">温度センサーを使って温度をはかるたいけん</span>
+          <span class="text-normal">温度センサーを使って温度をはかる体験</span>
+        </li>
+        <li>
+          <span class="text-easy">手のぬくもりで本体の温度がかわることを調べる学習</span>
+          <span class="text-normal">手のぬくもりで本体の温度がかわることを調べる学習</span>
+        </li>
+        <li>
+          <span class="text-easy">10秒という時間をいしきしながら温度を調べる活動</span>
+          <span class="text-normal">10秒という時間を意識しながら温度を調べる活動</span>
+        </li>
+        <li>
+          <span class="text-easy">はかった温度を数字で読み取り、ちがいを考える学習</span>
+          <span class="text-normal">はかった温度を数字で読み取り、ちがいを考える学習</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">手でにぎる前と後の温度をくらべる</span>
+          <span class="text-normal">手でにぎる前と後の温度をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">右手と左手でにぎったときの温度をくらべる</span>
+          <span class="text-normal">右手と左手でにぎったときの温度をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">手をはなしてから、温度がどのようにかわるかを調べる</span>
+          <span class="text-normal">手をはなしてから、温度がどのようにかわるかを調べる</span>
+        </li>
+        <li>
+          <span class="text-easy">日なたと日かげにおいたときの温度をくらべる</span>
+          <span class="text-normal">日なたと日かげにおいたときの温度をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">何回か温度をはかって、けっかを表やグラフにまとめる</span>
+          <span class="text-normal">何回か温度をはかって、けっかを表やグラフにまとめる</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-10秒温度計.hex"
+      download
+      aria-labelledby="
+        sample5-title
+        sample5-btn
+      "
+    >
+      <span id="sample5-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+<section id="section-6" aria-labelledby="section-6-h">
+
+  <h2 id="section-6-h">
+    <span aria-hidden="true">🧲</span>
+    <span class="text-easy" id="sample6-title">
+      じしゃくの力を見つけよう
+    </span>
+    <span class="text-normal">
+      磁石の力を見つけよう
+    </span>
+    <span class="meta">
+      — 理科（小学3年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、micro:bitのじきセンサーを使って、じしゃくを近づけたり遠ざけたりしたときの、じばの強さのへんかを調べることができます。目に見えないじしゃくのえいきょうをLEDの光や数字でたしかめながら、じしゃくのせいしつを学びます。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、micro:bitの磁気センサーを使って、磁石を近づけたり遠ざけたりしたときの、磁場の強さの変化を調べることができます。目に見えない磁石の影響をLEDの光や数字で確かめながら、磁石の性質を学びます。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-6-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">さいしょに「B」と右やじるしがかわりばんこにひょうじされる</span>
+          <span class="text-normal">最初に「B」と右矢印がかわりばんこに表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくをmicro:bitからはなして、Bボタンをおす</span>
+          <span class="text-normal">磁石をmicro:bitから離して、Bボタンを押す</span>
+        </li>
+        <li>
+          <span class="text-easy">さいしょのすうちがきろくされ、チェックマークが出てからそくていが始まる</span>
+          <span class="text-normal">最初の数値が記録され、チェックマークが出てから測定が始まる</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくをmicro:bitにゆっくり近づける</span>
+          <span class="text-normal">磁石をmicro:bitにゆっくり近づける</span>
+        </li>
+        <li>
+          <span class="text-easy">じばの強さがさいしょからどれくらいかわったかを、LEDで5だんかいに分けてひょうじする</span>
+          <span class="text-normal">磁場の強さが最初からどれくらい変わったかを、LEDで5段階に分けて表示する</span>
+        </li>
+        <li>
+          <span class="text-easy">へんかが大きくなるほど、LEDの光るだんがふえる</span>
+          <span class="text-normal">変化が大きくなるほど、LEDの光る段がふえる</span>
+        </li>
+        <li>
+          <span class="text-easy">Aボタンをおすと、さいしょとくらべてどれくらいすうちがかわったかがひょうじされる</span>
+          <span class="text-normal">Aボタンを押すと、最初とくらべてどれくらい数値が変わったかが表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくを遠ざけて、LEDの光り方がどうかわるかを調べる</span>
+          <span class="text-normal">磁石を遠ざけて、LEDの光り方がどう変わるかを調べる</span>
+        </li>
+        <li>
+          <span class="text-easy">Bボタンをもう一度おすと、そのときのすうちを新しいきじゅんとしてきろくする</span>
+          <span class="text-normal">Bボタンをもう一度押すと、そのときの数値を新しい基準として記録する</span>
+        </li>
+        <li>
+          <span class="text-easy">A+Bボタンを同時におすと、さいしょの画面にもどる</span>
+          <span class="text-normal">A+Bボタンを同時に押すと、最初の画面に戻る</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-6-gif"
+        src="img/202612_06.png"
+        alt="磁石の力を見つけようをmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-6-gif',
+          'img/202612_06.gif',
+          'img/202612_06.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">目に見えないじばのへんかをLEDでたしかめるたいけん</span>
+          <span class="text-normal">目に見えない磁場の変化をLEDで確かめる体験</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくを近づけたり遠ざけたりして、すうちのちがいを調べる学習</span>
+          <span class="text-normal">磁石を近づけたり遠ざけたりして、数値のちがいを調べる学習</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくとmicro:bitのきょりや向きをかえて、けっかをくらべる活動</span>
+          <span class="text-normal">磁石とmicro:bitの距離や向きを変えて、結果をくらべる活動</span>
+        </li>
+        <li>
+          <span class="text-easy">予想したこととじっさいのけっかをくらべて考える学習</span>
+          <span class="text-normal">予想したことと実際の結果をくらべて考える学習</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">じしゃくを1cmずつ近づけて、LEDの光り方を調べる</span>
+          <span class="text-normal">磁石を1cmずつ近づけて、LEDの光り方を調べる</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくのNきょくとSきょくで、すうちのかわり方をくらべる</span>
+          <span class="text-normal">磁石のNきょくとSきょくで、数値の変わり方をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">大きさや形のちがうじしゃくを使って、けっかをくらべる</span>
+          <span class="text-normal">大きさや形のちがう磁石を使って、結果をくらべる</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくを紙やプラスチックの向こうがわにおいて調べる</span>
+          <span class="text-normal">磁石を紙やプラスチックの向こう側において調べる</span>
+        </li>
+        <li>
+          <span class="text-easy">じしゃくまでのきょりとすうちを表やグラフにまとめる</span>
+          <span class="text-normal">磁石までの距離と数値を表やグラフにまとめる</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-じしゃくの力を見つけよう.hex"
+      download
+      aria-labelledby="
+        sample6-title
+        sample6-btn
+      "
+    >
+      <span id="sample6-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+<section id="section-7" aria-labelledby="section-7-h">
+
+  <h2 id="section-7-h">
+    <span aria-hidden="true">💡</span>
+    <span class="text-easy" id="sample7-title">
+      光でつたえるぼうさいメッセージ
+    </span>
+    <span class="text-normal">
+      光で伝える防災メッセージ
+    </span>
+    <span class="meta">
+      — 総合（小学3年生〜中学生）
+    </span>
+  </h2>
+
+  <p>
+    <span class="text-easy">
+      このプログラムでは、2台のmicro:bitを使って、音を使わずにぼうさいメッセージを送り合うことができます。どちらのmicro:bitからでも「助けて」や「ひなん」の合図を送り、相手のLEDに同じメッセージをひょうじできます。
+    </span>
+    <span class="text-normal">
+      このプログラムでは、2台のmicro:bitを使って、音を使わずに防災メッセージを送り合うことができます。どちらのmicro:bitからでも「助けて」や「ひなん」の合図を送り、相手のLEDに同じメッセージを表示できます。
+    </span>
+  </p>
+
+  <div class="grid" role="group" aria-labelledby="section-7-h">
+    <div class="card">
+      <h3>使い方</h3>
+      <ol>
+        <li>
+          <span class="text-easy">2台のmicro:bitに同じプログラムを入れる</span>
+          <span class="text-normal">2台のmicro:bitに同じプログラムを入れる</span>
+        </li>
+        <li>
+          <span class="text-easy">さいしょに「A」と「B」がかわりばんこにひょうじされる</span>
+          <span class="text-normal">最初に「A」と「B」がかわりばんこに表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">1台目のAボタンをおすと「タスケテ」の文字とSOSの光が出る</span>
+          <span class="text-normal">1台目のAボタンを押すと「タスケテ」の文字とSOSの光が出る</span>
+        </li>
+        <li>
+          <span class="text-easy">2台目にも電波で合図が送られ、同じメッセージがひょうじされる</span>
+          <span class="text-normal">2台目にも電波で合図が送られ、同じメッセージが表示される</span>
+        </li>
+        <li>
+          <span class="text-easy">SOSの光は短く3回、長く3回、短く3回のじゅんに点めつする</span>
+          <span class="text-normal">SOSの光は短く3回、長く3回、短く3回の順に点めつする</span>
+        </li>
+        <li>
+          <span class="text-easy">2台目のBボタンをおすと「ヒナン」の文字と「！」のマークが出る</span>
+          <span class="text-normal">2台目のBボタンを押すと「ヒナン」の文字と「！」のマークが出る</span>
+        </li>
+        <li>
+          <span class="text-easy">1台目にも電波で合図が送られ、同じメッセージに切りかわる</span>
+          <span class="text-normal">1台目にも電波で合図が送られ、同じメッセージに切りかわる</span>
+        </li>
+        <li>
+          <span class="text-easy">どちらのmicro:bitからでもAとBのボタンでメッセージを送り合える</span>
+          <span class="text-normal">どちらのmicro:bitからでもAとBのボタンでメッセージを送り合える</span>
+        </li>
+        <li>
+          <span class="text-easy">A+Bボタンを同時におすと、両方のメッセージが止まり、さいしょの画面にもどる</span>
+          <span class="text-normal">A+Bボタンを同時に押すと、両方のメッセージが止まり、最初の画面に戻る</span>
+        </li>
+      </ol>
+
+      <img
+        id="section-7-gif"
+        src="img/202612_07.png"
+        alt="光で伝える防災メッセージをmicro:bitで動かしているようす"
+        width="320"
+        height="240"
+        style="display:block; margin-bottom:10px;"
+      >
+      <button
+        class="btn"
+        onclick="toggleGif(
+          'section-7-gif',
+          'img/202612_07.gif',
+          'img/202612_07.png',
+          this
+        )"
+        aria-label="アニメーションの再生・停止"
+      >
+        見る
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>ねらい</h3>
+      <ul>
+        <li>
+          <span class="text-easy">電波を使って2台のmicro:bitでじょうほうを送り合うたいけん</span>
+          <span class="text-normal">電波を使って2台のmicro:bitで情報を送り合う体験</span>
+        </li>
+        <li>
+          <span class="text-easy">音にたよらず、光や文字でじょうほうをつたえる学習</span>
+          <span class="text-normal">音にたよらず、光や文字で情報を伝える学習</span>
+        </li>
+        <li>
+          <span class="text-easy">SOSの光のリズムを知る活動</span>
+          <span class="text-normal">SOSの光のリズムを知る活動</span>
+        </li>
+        <li>
+          <span class="text-easy">聞こえ方がちがう人にもつたわるぼうさいのほうほうを考える学習</span>
+          <span class="text-normal">聞こえ方がちがう人にも伝わる防災の方法を考える学習</span>
+        </li>
+      </ul>
+
+      <h3>チャレンジ</h3>
+      <ul>
+        <li>
+          <span class="text-easy">2台のきょりをかえて、電波がとどくか調べる</span>
+          <span class="text-normal">2台の距離を変えて、電波が届くか調べる</span>
+        </li>
+        <li>
+          <span class="text-easy">かべをはさんだ場所でもメッセージがとどくかためす</span>
+          <span class="text-normal">かべをはさんだ場所でもメッセージが届くか試す</span>
+        </li>
+        <li>
+          <span class="text-easy">助けをもとめる人と知らせを受ける人に分かれて、ぼうさいくんれんを行う</span>
+          <span class="text-normal">助けを求める人と知らせを受ける人に分かれて、防災訓練を行う</span>
+        </li>
+        <li>
+          <span class="text-easy">光の点めつや文字をくふうして、もっとわかりやすい合図を考える</span>
+          <span class="text-normal">光の点めつや文字を工夫して、もっとわかりやすい合図を考える</span>
+        </li>
+        <li>
+          <span class="text-easy">友だちとメッセージを送り合い、正しく意味がつたわるかたしかめる</span>
+          <span class="text-normal">友だちとメッセージを送り合い、正しく意味が伝わるか確かめる</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <a
+      class="btn"
+      href="samples/microbit-光でつたえるぼうさいメッセージ.hex"
+      download
+      aria-labelledby="
+        sample7-title
+        sample7-btn
+      "
+    >
+      <span id="sample7-btn">
+        サンプルコードをダウンロード
+      </span>
+    </a>
+  </p>
+</section>
+
+
+  <p class="foot">
+    本情報の内容 (添付文書、リンク先などを含む) は、
+    作成日時点でのものであり、
+    予告なく変更される場合があります。
+  </p>
+  </main>
+  <div id="footer"></div>
+  <script src="js/common.js"></script>
+</body>
+</html>
